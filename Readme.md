@@ -31,12 +31,6 @@ https://api.themoviedb.org/
 
 ---
 
-## 📷 Preview
-
-Search for any movie and view its details including rating and description.
-
----
-
 ## 📁 Project Structure
 
 CineScope
